@@ -42,7 +42,7 @@ alias[effect:set_sub_doctrine] = <subdoctrine>
 ### track = 1 to refer to the first armor track, and track = 2 to refer to the second armor track.
 ## scope = country
 alias[effect:set_sub_doctrine] = {
-	set_sub_doctrine = <subdoctrine>
+	sub_doctrine = <subdoctrine>
 	## cardinality = 0..1
 	folder = <doctrine_folder>
 	## cardinality = 0..1
